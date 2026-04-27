@@ -8,6 +8,10 @@ The example in this repo is a Liquid Glass theme toggle built in
 [`app/(tabs)/index.tsx`](app/(tabs)/index.tsx) and shown only on iOS, because
 SwiftUI components are native iOS views.
 
+## Demo
+
+https://github.com/user-attachments/assets/6a613b6f-ce3e-400f-bd28-fdce5f1e21dd
+
 ## Requirements
 
 - Node.js
